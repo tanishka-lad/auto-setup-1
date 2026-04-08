@@ -1,0 +1,51 @@
+
+--- Starting Installation for Notepad++ ---
+[Notepad++] Starting installation for Notepad++...
+[Notepad++] Running command: winget install --id Notepad++.Notepad++ --exact --silent --accept-package-agreements --accept-source-agreements
+[Notepad++] 
+[Notepad++] -
+[Notepad++] \
+[Notepad++] 
+[Notepad++] Found Notepad++ [Notepad++.Notepad++] Version 8.9.3
+[Notepad++] This application is licensed to you by its owner.
+[Notepad++] Microsoft is not responsible for, nor does it grant any licenses to, third-party packages.
+[Notepad++] Downloading https://github.com/notepad-plus-plus/notepad-plus-plus/releases/download/v8.9.3/npp.8.9.3.Installer.x64.exe
+[Notepad++] 
+[Notepad++] -
+[Notepad++] \
+[Notepad++] |
+[Notepad++] /
+[Notepad++] -
+[Notepad++] \
+[Notepad++] |
+[Notepad++] /
+[Notepad++] -
+[Notepad++] \
+[Notepad++] |
+[Notepad++] /
+[Notepad++] -
+[Notepad++] 
+[Notepad++] 
+[Notepad++] â–ˆâ–ˆâ–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’â–’   569 KB / 6.55 MB
+[Notepad++] â–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆâ–ˆ  6.55 MB / 6.55 MB
+[Notepad++] Successfully verified installer hash
+[Notepad++] Starting package install...
+[Notepad++] 
+[Notepad++] -
+[Notepad++] \
+[Notepad++] |
+[Notepad++] /
+[Notepad++] -
+[Notepad++] \
+[Notepad++] |
+[Notepad++] /
+[Notepad++] -
+[Notepad++] \
+[Notepad++] |
+[Notepad++] /
+[Notepad++] -
+[Notepad++] \
+[Notepad++] 
+[Notepad++] Successfully installed
+[Notepad++] Installation successful.
+--- SUCCESS Installation for Notepad++ ---
